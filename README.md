@@ -95,6 +95,3 @@ PktData:- 154  ...
 
 Actual values will vary based on the board, ADC readings, connected sensor, and GPIO configuration.
 
-## License
-
-No license has been specified for this repository.
